@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Number 🎯</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container fade-in">
+      <h1>🎯 <br />Guess the Number!</h1>
+      <p>
+        I'm thinking of a number between <strong>1</strong> and
+        <strong>100</strong>.
+      </p>
+      <form action="">
+        <div>
+          <input
+            type="number"
+            id="guess"
+            placeholder="Enter your guess"
+            min="1"
+            max="100"
+          />
+          <small id="required" style="display: none"
+            >This field is required</small
+          >
+        </div>
+        <button id="submit">Guess</button>
+      </form>
+      <p id="guessNumber"></p>
+      <p class="message" id="message"></p>
+      <button class="reset-btn" id="reset">Play Again 🔁</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
